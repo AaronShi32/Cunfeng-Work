@@ -35,8 +35,8 @@ export default function Home() {
       </div>
 
       <div className={home.languageToggle} role="group" aria-label="Language">
-        <button type="button" className={language === 'zh' ? home.languageActive : ''} aria-pressed={language === 'zh'} onClick={() => setLanguage('zh')}>中文</button>
-        <button type="button" className={language === 'en' ? home.languageActive : ''} aria-pressed={language === 'en'} onClick={() => setLanguage('en')}>EN</button>
+        <button type="button" className={language === 'zh' ? home.languageActive : ''} aria-pressed={language === 'zh'} onClick={() => setLanguage('zh')}>ch</button>
+        <button type="button" className={language === 'en' ? home.languageActive : ''} aria-pressed={language === 'en'} onClick={() => setLanguage('en')}>en</button>
       </div>
     </PageLayout>
   );

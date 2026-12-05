@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 382" font-family="Segoe UI,Arial,sans-serif">
+<rect width="680" height="382" fill="#f4f5f6"/>
+<text x="36" y="43" fill="#51555d" font-size="14" letter-spacing="2">ALIBABA CLOUD</text>
+<text x="36" y="85" fill="#292b30" font-size="32" font-weight="650">Cross-zone Migration</text>
+<path d="M110 180H563" stroke="#858a92" stroke-width="3"/>
+<rect x="36" y="135" width="172" height="90" rx="12" fill="#fff" stroke="#c7cacf"/>
+<g text-anchor="middle" fill="#373a40">
+<text x="122" y="177" font-size="24" font-weight="650">Zone A</text>
+<text x="122" y="205" font-size="16">源 ECS 实例</text>
+</g>
+<rect x="254" y="135" width="172" height="90" rx="12" fill="#e8eaed" stroke="#c7cacf"/>
+<g text-anchor="middle" fill="#373a40">
+<text x="340" y="177" font-size="24" font-weight="650">迁移</text>
+<text x="340" y="205" font-size="16">数据一致性</text>
+</g>
+<rect x="472" y="135" width="172" height="90" rx="12" fill="#fff" stroke="#c7cacf"/>
+<g text-anchor="middle" fill="#373a40">
+<text x="558" y="177" font-size="24" font-weight="650">Zone B</text>
+<text x="558" y="205" font-size="16">目标 ECS 实例</text>
+</g>
+<rect x="36" y="258" width="608" height="87" rx="12" fill="#fff" stroke="#d3d5d9"/>
+<g x="56" fill="#51555d">
+<text x="56" y="292" font-size="20" font-weight="650">Migration strategy</text>
+<text x="56" y="323" font-size="17">Data consistency   ·   Network type conversion</text>
+</g>
+</svg>

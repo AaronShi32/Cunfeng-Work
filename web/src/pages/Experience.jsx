@@ -1,3 +1,5 @@
+import migrationImage from '../../img/Alibaba/migration.svg';
+import eniImage from '../../img/Alibaba/eni.svg';
 import React, { useState } from 'react';
 import { PageLayout, ZoomableImageModal } from '../components';
 import anim from '../styles/animation.module.css';
@@ -74,6 +76,8 @@ const M365_PROJECTS = [
 const ALI_PROJECTS = [
   {
     key: 'eni',
+    image: eniImage,
+    imageAlt: '云服务器 → 弹性网卡 → 虚拟交换机',
     icon: <IconNetwork />,
     title: 'ENI (弹性网卡)',
     desc: '阿里云 VPC 弹性网络接口，负责网络接口创建、绑定、解绑、RDMA 等核心功能。',
@@ -84,6 +88,8 @@ const ALI_PROJECTS = [
   },
   {
     key: 'migration',
+    image: migrationImage,
+    imageAlt: '源 ECS 实例 → 数据一致性 → 目标 ECS 实例',
     icon: <IconShuffle />,
     title: '跨可用区实例迁移',
     desc: '跨可用区 ECS 实例迁移方案，负责迁移策略设计、数据一致性保障与网络类型转换。',
@@ -170,6 +176,12 @@ export default function Experience() {
                 <h3 className={exp.cardTitle}>{p.title}</h3>
               </div>
               <p className={exp.cardDesc}>{p.desc}</p>
+              <img
+                src={p.image}
+                alt={p.imageAlt}
+                className={exp.cardImage}
+                onClick={() => setModalImage({ src: p.image, alt: p.imageAlt })}
+              />
               {p.links && (
                 <div className={exp.linkRow}>
                   {p.links.map((link) => (

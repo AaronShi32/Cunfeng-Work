@@ -148,6 +148,14 @@
   box-shadow: 0 4px 16px rgba(41, 43, 48, 0.12);
 }
 
+.cardImage:has(+ .linkRow) {
+  display: block;
+}
+
+.cardImage + .linkRow {
+  margin-top: 14px;
+}
+
 .linkRow {
   display: flex;
   flex-direction: column;
